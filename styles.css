@@ -1,0 +1,44 @@
+.banner{
+    height: 100vh;
+    padding-top: 80px;
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),url("banner.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.navbar-darkglass {
+  background-color: rgba(0, 0, 0, 0.5); 
+  backdrop-filter: blur(6px);          
+}
+
+.navbar-darkglass .navbar-brand,
+.navbar-darkglass .nav-link {
+  color: #fff !important;
+}
+
+.navbar-darkglass .nav-link:hover {
+  color: #ed82cd !important; 
+}
+
+.btn-secondary {
+  background-color: #f5ade0 !important;
+  border-color: #ed82cd !important;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #ed82cd !important;
+  border-color: #ed82cd !important;
+}
+
+.icon-service{
+  width: 90px;
+  height: 90px;
+  border: solid #fff 2px;
+  border-radius: 50px;
+  color: #ffff;
+}
+
+.main-color{
+  background-color: #b06868;
+}
